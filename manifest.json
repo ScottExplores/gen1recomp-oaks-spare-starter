@@ -1,0 +1,20 @@
+{
+  "id": "oak_spare_starter",
+  "name": "Oak's Spare Starter",
+  "version": "0.1.1",
+  "api": 2,
+  "entry": "main.lua",
+  "profile": "content",
+  "game_version": "0.0.0-dev || >=0.1.75 <2.0.0",
+  "category": "GAMEPLAY",
+  "priority": 200,
+  "dependencies": [],
+  "optional_dependencies": [],
+  "conflicts": ["random_starters"],
+  "incompatible": [],
+  "games": ["red", "blue"],
+  "experimental": false,
+  "permissions": ["engine_internals"],
+  "github": "ScottExplores/gen1recomp-oaks-spare-starter",
+  "description": "Lets you claim Professor Oak's unchosen level-5 starter after the lab rival battle, provided your party has room."
+}

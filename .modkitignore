@@ -1,0 +1,10 @@
+tests/main.lua
+tests/integration.lua
+tests/README.md
+dist/oak_spare_starter-0.1.0.zip
+.luarc.json
+DIFFERENCES.md
+TEST-REPORT.md
+index/README.md
+index/description.md
+index/meta.json

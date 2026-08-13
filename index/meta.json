@@ -1,0 +1,21 @@
+{
+  "id": "oak_spare_starter",
+  "title": "Oak's Spare Starter",
+  "author": "Scott",
+  "summary": "Return after the lab rival battle and claim the starter neither you nor your rival chose, once, with a free party slot.",
+  "version": "0.1.1",
+  "repo": "https://github.com/ScottExplores/gen1recomp-oaks-spare-starter",
+  "github": "ScottExplores/gen1recomp-oaks-spare-starter",
+  "automatic_version_check": true,
+  "categories": ["GAMEPLAY", "CONTENT"],
+  "tags": ["starter", "oaks lab", "gift pokemon", "red blue"],
+  "api": 2,
+  "game_version": "0.0.0-dev || >=0.1.75 <2.0.0",
+  "profile": "content",
+  "affects_link": false,
+  "experimental": false,
+  "permissions": ["engine_internals"],
+  "dependencies": [],
+  "conflicts": ["random_starters"],
+  "license": "MIT"
+}
